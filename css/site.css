@@ -333,3 +333,9 @@ a{color:inherit}
 @media (max-width:639px){
   .row--big .rph{flex:1 1 100%!important}
 }
+
+/* client name */
+.cover__for{margin:0 0 10px;font:italic 400 clamp(18px,2vw,26px)/1.2 var(--serif);color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+@media (orientation:portrait) and (max-width:900px){.cover__for{color:var(--ink);text-shadow:none;margin-bottom:8px}}
+.sign__to{margin:0 0 14px;font:italic 400 clamp(26px,3.6vw,48px)/1.1 var(--serif);color:var(--lime)}
+.nw{white-space:nowrap}
