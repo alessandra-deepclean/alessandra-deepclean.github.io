@@ -339,3 +339,4 @@ a{color:inherit}
 @media (orientation:portrait) and (max-width:900px){.cover__for{color:var(--ink);text-shadow:none;margin-bottom:8px}}
 .sign__to{margin:0 0 14px;font:italic 400 clamp(26px,3.6vw,48px)/1.1 var(--serif);color:var(--lime)}
 .nw{white-space:nowrap}
+@media (min-width:900px){.scope__list li:last-child:nth-child(odd){grid-column:1/-1}}
